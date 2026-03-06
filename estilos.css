@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(118, 161, 239);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+h1{
+    color: darkblue;
+    text-align: center;
+}
+
+p{
+
+    font-size: 20px;
+}
